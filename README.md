@@ -27,44 +27,44 @@
 
 ## 论文
 
-1. **Yi L**, Liu J, Wan Z, Ren K, Chen C. Regulatable and Privacy-Preserving Blockchain via Anomaly Detection on Private Transactions[J]. IEEE Transactions on Information Forensics and Security, 2025.（**CCF A，SCI Q1 Top，一作**，隐私交易的反洗钱检测）
+1. **Yi L**, Liu J, Wan Z, Ren K, Chen C. Regulatable and Privacy-Preserving Blockchain via Anomaly Detection on Private Transactions[J]. IEEE Transactions on Information Forensics and Security, 2025.（**CCF A，中科院Q1 Top**，隐私交易的反洗钱检测）
 
-2. **Yi L**, Liu J, Wan Z, Ren K, Chen C. Blockchain-Enhanced Verifiable Secure Inference for Regulatable Privacy-Preserving Transactions[J]. IEEE Transactions on Dependable and Secure Computing, 2025.（**CCF A，一作**，隐私计算的数据源验证）
+2. **Yi L**, Liu J, Wan Z, Ren K, Chen C. Blockchain-Enhanced Verifiable Secure Inference for Regulatable Privacy-Preserving Transactions[J]. IEEE Transactions on Dependable and Secure Computing, 2025.（**CCF A**，隐私计算的数据源验证）
 
-3. **Yi L**, Sun Y, Wang B, et al. CCUBI: A cross‐chain based premium competition scheme with privacy preservation for usage‐based insurance[J]. International Journal of Intelligent Systems, 2022, 37(12): 11522-11546.（**SCI Q1 Top，一作**，车联网隐私保护）
+3. **Yi L**, Sun Y, Wang B, et al. CCUBI: A cross‐chain based premium competition scheme with privacy preservation for usage‐based insurance[J]. International Journal of Intelligent Systems, 2022.（**中科院Q1 Top**，车联网隐私保护）
 
-4. **Yi L**, Liu J, Wan Z. Blockchain-Based Secure and Composable Model for Semi-Honest Privacy-Preserving Computation[C]. 2025 IEEE International Conference on Cyber Resilience and Endogenous Safety & Security (CRESS). IEEE, 2025. （**EI，一作**，通用隐私计算框架）
+4. **Yi L**, Liu J, Wan Z. Blockchain-Based Secure and Composable Model for Semi-Honest Privacy-Preserving Computation[C]. 2025 IEEE International Conference on Cyber Resilience and Endogenous Safety & Security (CRESS). （**EI**，通用隐私计算框架）
 
-5. Ying Z, **Yi L**, Ma M. BEHT: blockchain-based efficient highway toll paradigm for opportunistic autonomous vehicle platoon[J]. Wireless Communications and Mobile Computing, 2020, 2020: 1-13.（**CCF C，学生一作**，可信车联网协同）
+5. Ying Z, **Yi L**, Ma M. BEHT: blockchain-based efficient highway toll paradigm for opportunistic autonomous vehicle platoon[J]. Wireless Communications and Mobile Computing, 2020.（**CCF C**，可信车联网协同）
 
-6. Sun Y, **Yi L**, Duan L, et al. A Decentralized Cross-Chain Service Protocol based on Notary Schemes and Hash-Locking[C]. 2022 IEEE International Conference on Services Computing (SCC). IEEE Computer Society, 2022: 152-157.（**CCF C**，跨链协议设计）
+6. Sun Y, **Yi L**, Duan L, et al. A Decentralized Cross-Chain Service Protocol based on Notary Schemes and Hash-Locking[C]. 2022 IEEE International Conference on Services Computing (SCC).（**CCF C**，跨链协议设计）
 
-7. Ying Z, Ma M, **Yi L**. BAVPM: practical autonomous vehicle platoon management supported by blockchain technique[C]. 2019 4th International Conference on Intelligent Transportation Engineering (ICITE). IEEE, 2019: 256-260.（**EI**，车联网身份管理）
+7. Ying Z, Ma M, **Yi L**. BAVPM: practical autonomous vehicle platoon management supported by blockchain technique[C]. 2019 4th International Conference on Intelligent Transportation Engineering (ICITE).（**EI**，车联网身份管理）
 
-8. Orsini H, Bao H, Zhou Y, Xu X, **Yi L**, et al. AdvCat: Domain-Agnostic Robustness Assessment for Cybersecurity-Critical Applications with Categorical Inputs[C]. 2022 IEEE International Conference on Big Data (Big Data). IEEE, 2022: 1060-1069.（**CCF C**，模型鲁棒性分析）
+8. Orsini H, Bao H, Zhou Y, Xu X, **Yi L**, et al. AdvCat: Domain-Agnostic Robustness Assessment for Cybersecurity-Critical Applications with Categorical Inputs[C]. 2022 IEEE International Conference on Big Data (Big Data).（**CCF C**，模型鲁棒性分析）
 
-9. 张铮,张星娜,吕卓,**易龙杨**等. 基于深度学习的智能合约漏洞检测方法. 重庆邮电大学学报(自然科学版), 2022, 34(5): 914-920.（**中文核心**，智能合约安全）
+9. 张铮,张星娜,吕卓,**易龙杨**等. 基于深度学习的智能合约漏洞检测方法. 重庆邮电大学学报(自然科学版), 2022.（**中文核心**，智能合约安全）
 
 10. **易龙杨**.基于区块链跨链的车联网隐私保护方法研究[D].北京交通大学,2023.（**硕士学位**论文）
 
 
 ## 专利/软著
 
-1. 任奎,**易龙杨**,刘健,万志国. 基于区块链的大模型隐私推理方法、设备及介质[P]. 浙江省：CN202611335880.7,2026-08-31.（**一作**）
+1. 任奎,**易龙杨**,刘健,万志国. 基于区块链的大模型隐私推理方法、设备及介质[P]. 浙江省：CN202611335880.7,2026-08-31.（**实审**）
 
-2. 任奎,**易龙杨**,刘健,万志国. 基于区块链的可验证大模型隐私推理方法、设备及介质[P]. 浙江省：202611335873.7,2026-08-31.（**一作**）
+2. 任奎,**易龙杨**,刘健,万志国. 基于区块链的可验证大模型隐私推理方法、设备及介质[P]. 浙江省：202611335873.7,2026-08-31.（**实审**）
 
-3. 任奎,**易龙杨**,刘健,万志国. 基于区块链的通用安全可重组输入数据与计算过程隐私保护方法[P]. 浙江省：CN202611285397.2,2026-08-24.（**一作**）
+3. 任奎,**易龙杨**,刘健,万志国. 基于区块链的通用安全可重组输入数据与计算过程隐私保护方法[P]. 浙江省：CN202611285397.2,2026-08-24.（**实审**）
 
-4. 任奎,**易龙杨**,刘健,万志国. 基于区块链的通用安全可重组计算结果隐私保护方法[P]. 浙江省：202611285407.2,2026-08-24.（**一作**）
+4. 任奎,**易龙杨**,刘健,万志国. 基于区块链的通用安全可重组计算结果隐私保护方法[P]. 浙江省：202611285407.2,2026-08-24.（**实审**）
 
-5. 刘健,**易龙杨**,万志国,任奎. 一种隐私保护区块链中的异常交易监管方法和装置[P]. 浙江省：CN202311841973.3,2024-06-25.（**一作**）
+5. 刘健,**易龙杨**,万志国,任奎. 一种隐私保护区块链中的异常交易监管方法和装置[P]. 浙江省：CN202311841973.3,2024-06-25.（**实审**）
 
-6. 王伟,**易龙杨**,沈蒙,蒋芃,祝烈煌,张大伟,段莉,孙阳阳,王斌,李超,周英楠,王俊勇. 一种基于零知识证明的隐私保护跨链交易验证方法[P]. 北京市：ZL202310473481.7,2024-01-02.（**已授权，一作**）
+6. 王伟,**易龙杨**,沈蒙,蒋芃,祝烈煌,张大伟,段莉,孙阳阳,王斌,李超,周英楠,王俊勇. 一种基于零知识证明的隐私保护跨链交易验证方法[P]. 北京市：ZL202310473481.7,2024-01-02.（**已授权**）
 
-7. 王伟,**易龙杨**,段莉,孙阳阳. 一种基于跨链技术的定制化车险竞价隐私保护方法[P]. 北京市：ZL202210405098.3,2023-06-16.（**已授权，一作**）
+7. 王伟,**易龙杨**,段莉,孙阳阳. 一种基于跨链技术的定制化车险竞价隐私保护方法[P]. 北京市：ZL202210405098.3,2023-06-16.（**已授权**）
 
-8. 应作斌,**易龙杨**,杨钊. 一种基于区块链的车队ETC支付信息处理系统及方法[P]. 安徽省：CN110782348A,2020-02-11.（**一作**）
+8. 应作斌,**易龙杨**,杨钊. 一种基于区块链的车队ETC支付信息处理系统及方法[P]. 安徽省：CN110782348A,2020-02-11.（**实审**）
 
 9. 王伟,孙阳阳,段莉,**易龙杨**. 基于公证人和哈希锁定的去中心化跨链协议通信方法[P]. 北京市：CN114363050B,2022-11-11.（**已授权**）
 
@@ -138,8 +138,8 @@
 
 # 荣誉奖项
 
-- 2026.11 浙江大学博士学业优秀奖助金（一等奖）
-- 2026.11 传化集团奖学金（一等奖，2万）
+- 2026.12 浙江大学博士学业优秀奖助金（一等奖）
+- 2026.12 传化集团奖学金（一等奖，2万）
 - 2026.10 浙江大学五好研究生
 - 2026.10 浙江大学优秀研究生
 - 2025.12 浙江大学博士学业优秀奖助金（二等奖）
@@ -161,4 +161,4 @@
 ---
 
 
-（更新时间：2026.11）
+（更新时间：2026.12）
